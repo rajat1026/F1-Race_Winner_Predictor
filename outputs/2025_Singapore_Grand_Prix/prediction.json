@@ -1,0 +1,60 @@
+{
+    "year": 2025,
+    "grand_prix": "Singapore Grand Prix",
+    "predicted_winner": "RUS",
+    "predicted_winner_team": "Mercedes",
+    "win_probability": 0.9982753155983973,
+    "top_predictions": [
+        {
+            "position": 1,
+            "driver": "RUS",
+            "team": "Mercedes",
+            "win_probability": 0.9982753155983973,
+            "qualifying_position": 1
+        },
+        {
+            "position": 2,
+            "driver": "VER",
+            "team": "Red Bull Racing",
+            "win_probability": 0.0003392109640813591,
+            "qualifying_position": 2
+        },
+        {
+            "position": 3,
+            "driver": "NOR",
+            "team": "McLaren",
+            "win_probability": 0.0003158974408826304,
+            "qualifying_position": 5
+        },
+        {
+            "position": 4,
+            "driver": "SAI",
+            "team": "Williams",
+            "win_probability": 6.300625685822818e-05,
+            "qualifying_position": 13
+        },
+        {
+            "position": 5,
+            "driver": "HUL",
+            "team": "Kick Sauber",
+            "win_probability": 6.298683467116737e-05,
+            "qualifying_position": 11
+        }
+    ],
+    "api_calls_used": 28,
+    "model_metrics": {
+        "training_accuracy": 1.0,
+        "training_races": 4,
+        "api_calls_used": 13
+    },
+    "top_k": 5,
+    "explanation": {
+        "narrative": "RUS predicted to win based on: front row start (P1), excellent recent form, strong team performance",
+        "key_factors": {
+            "qualifying_position": 1,
+            "recent_form": 2.67,
+            "team_strength": 17.67,
+            "practice_pace": 123.65
+        }
+    }
+}
